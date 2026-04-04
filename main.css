@@ -1,0 +1,55 @@
+body{
+    margin: 0;
+    text-align:center ;
+}
+.Subtitle-nav{
+    background-color: #28DDBF;
+    height:171px ;
+    width: 1046px; 
+    margin-top: 50px;
+    display: inline-block;
+    place-content: center;
+}
+
+
+nav{
+    background-color: #F50909;
+    height: 100px;
+    display:flex ;
+    align-items: center;
+    padding-left: 32px;
+    
+}
+
+p{
+    margin: 0;
+}
+input{
+    background-color: #17D599;
+    height: 98px;
+    width: 688px;
+    padding-left: 15px;
+    border: 0px;
+    text-align: center;
+    margin-top: 50px;
+}
+form{
+    margin-top: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+button{
+    width: 238px;
+    height: 111px;
+    margin-top: 36px;
+    background-color: #E3AFE4;
+}
+.title-nav{
+    color: white;
+    font-size: 64px;
+}
+.Subtitle{
+    font-size:40px ;
+    margin-top: 48px;
+}
